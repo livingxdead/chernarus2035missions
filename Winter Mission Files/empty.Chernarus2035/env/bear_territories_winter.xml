@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <territory color="1364525056">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="7057.5" z="19136.3" r="200"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="7343.75" z="19505" r="200"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="6492.5" z="17931.3" r="200"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="5951.25" z="18195" r="200"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="1392.5" z="19803.8" r="200"/>
+    </territory>
+    <territory color="1364525056">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="3830" z="18172.5" r="140"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="6060" z="19127.5" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="6425" z="18840" r="160"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="5377.5" z="17937.5" r="200"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="7365" z="18485" r="180"/>
+    </territory>
+    <territory color="1364525056">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="175" z="17825" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="700" z="17315" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="1135" z="18040" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="2950" z="17970" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="295" z="19440" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="6176.67" z="19743.3" r="150"/>
+    </territory>
+    <territory color="1364525056">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="2315" z="18076" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="2577.5" z="18770.5" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="4158.5" z="19588" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="5592.5" z="20002.5" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="3782" z="20028" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="3977" z="19135.5" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="4857.5" z="19515" r="180"/>
+    </territory>
+    <territory color="1364525056">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="695.25" z="19734.5" r="200"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="298.5" z="19942.3" r="150"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="1027.5" z="20084.8" r="160"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="674.75" z="19053.8" r="120"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="1367" z="18972" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="3041" z="19652" r="180"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="2457" z="19297" r="180"/>
+    </territory>
+</territory-type>

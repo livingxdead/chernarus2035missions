@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <territory color="855638016">
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="4222.5" z="19426.9" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="2538.75" z="19556.9" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="4594.06" z="19164.4" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="2494.38" z="19248.8" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="3333.44" z="19335" r="150"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="3811.88" z="19999.5" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="6500" z="19370.2" r="150"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="4197.5" z="18995" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="2762.19" z="18857.5" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="5991.78" z="18982.5" r="150"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="3948.65" z="19317.6" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="3036.88" z="18990.6" r="150"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="2452.82" z="18791.9" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="4625.94" z="19440" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="3676" z="18404" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="1439.88" z="18715.6" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="1180.69" z="18696.5" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="2735.26" z="18393.2" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="2279.44" z="18578.6" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="92.1311" z="18109.1" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="1601.82" z="18467.1" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="682.761" z="18295.5" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="3323.38" z="18702.6" r="150"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="3930.82" z="18718.2" r="150"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="1760.32" z="17772.4" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="704.441" z="19638.5" r="110"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="340" z="19560" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="5280" z="18796" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="4496" z="18836" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="5636.67" z="18713.3" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="5923.33" z="18716.7" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="6366.67" z="18943.3" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="6630" z="18933.3" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="7406.67" z="19260" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="5470" z="19516.7" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="6503.33" z="19843.3" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="4886.67" z="19446.7" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="5753.33" z="19426.7" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="6066.67" z="19690" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="5233.33" z="19320" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="4986.67" z="19303.3" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="2133.33" z="19060" r="80"/>
+        <zone name="Zone_hen" smin="0" smax="0" dmin="0" dmax="0" x="3566.67" z="19133.3" r="80"/>
+    </territory>
+</territory-type>
