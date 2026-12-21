@@ -101,6 +101,7 @@
 				<item name="VitaminBottle" chance="0.05" />
 				<item name="TetracyclineAntibiotics" chance="0.1" />
 				<item name="Thermometer" chance="0.05" />
+				<item name="ChelatingTablets" chance="0.1" />
 		</cargo>
 		<cargo chance="0.25" name="toolsPolice">
 				<item name="Battery9V" chance="0.1" />
@@ -125,6 +126,7 @@
 				<item name="CharcoalTablets" chance="0.10" />
 				<item name="PainkillerTablets" chance="0.10" />
 				<item name="VitaminBottle" chance="0.10" />
+				<item name="ChelatingTablets" chance="0.1" />
 		</cargo>
 		<cargo chance="0.35" name="toolsIndustrial">
 				<item name="Pipe" chance="0.07" />
@@ -187,6 +189,7 @@
 				<item name="PeachesCan" chance="0.10" />
 				<item name="SpaghettiCan" chance="0.09" />
 				<item name="BakedBeansCan" chance="0.10" />
+				<item name="ChelatingTablets" chance="0.1" />
 		</cargo>
 		<cargo chance="0.1" name="mixHunter">
 				<item name="Paper" chance="0.1" />
@@ -270,6 +273,7 @@
 		<attachments chance="0.20" name="vestsHunter">
 			<item name="HuntingVest" chance="0.50" />
 			<item name="ChestHolster" chance="0.50" />
+				<item name="HuntingVest_Winter" chance="0.50" />
 		</attachments>
 		<!--VILLAGE ATTACHMENTS-->
 		<attachments chance="0.20" name="hatsVillage">
@@ -304,6 +308,10 @@
 				<item name="TaloonBag_Green" chance="0.10" />
 				<item name="TaloonBag_Orange" chance="0.10" />
 				<item name="TaloonBag_Violet" chance="0.10" />
+				<item name="ChildBag_Blue" chance="0.10" />
+				<item name="ChildBag_Red" chance="0.10" />
+				<item name="ChildBag_Green" chance="0.10" />
+				<item name="ArmyPouch_Beige" chance="0.10" />
 		</attachments>
 		<attachments chance="0.00" name="glassesVillage"> <!--was chance="0.30"; removed coz of attachment slot is missing -->
 			<item name="ThickFramesGlasses" chance="0.10" />
@@ -333,6 +341,7 @@
 			<item name="ZmijovkaCap_Black" chance="0.05" />
 			<item name="ZmijovkaCap_Blue" chance="0.05" />
 			<item name="ZmijovkaCap_Brown" chance="0.05" />
+				<item name="BoonieHat_Winter" chance="0.05" />
 		</attachments>
 		<attachments chance="0.10" name="handsCity">
 				<item name="NailedBaseballBat" chance="1.0" />
@@ -354,6 +363,7 @@
 			<item name="TaloonBag_Blue" chance="0.10" />
 			<item name="TaloonBag_Violet" chance="0.10" />
 			<item name="TaloonBag_Green" chance="0.10" />
+				<item name="ArmyPouch_Beige" chance="0.30" />
 		</attachments>
 		<attachments chance="0.30" name="hatsCitySkate">
 			<item name="SkateHelmet_Blue" chance="0.20" />
@@ -428,6 +438,7 @@
 			<item name="UKAssVest_Khaki" chance="0.2" />
 			<item name="UKAssVest_Olive" chance="0.2" />
 			<item name="SmershVest" chance="0.05" />
+				<item name="UKAssVest_Winter" chance="0.20" />
 		</attachments>
 		<attachments chance="0.08" name="bagsArmy">
 			<item name="DuffelBagSmall_Camo" chance="0.10" />
@@ -439,9 +450,13 @@
 			<item name="AssaultBag_Ttsko" chance="0.10" />
 			<item name="AssaultBag_Black" chance="0.10" />
 			<item name="TortillaBag" chance="0.10" />
+				<item name="AssaultBag_Winter" chance="0.10" />
+				<item name="TortillaBag_Winter" chance="0.5" />
 		</attachments>
 		<attachments chance="1.00" name="HeavyArmorArmy">
 			<item name="PlateCarrierVest" chance="1.00" />
+				<item name="PlateCarrierVest_Black" chance="0.5" />
+				<item name="PlateCarrierVest_Green" chance="0.5" />
 		</attachments>
 		<attachments chance="1.00" name="HeavyHelmetArmy">
 			<item name="Ssh68Helmet" chance="1.00" />
@@ -519,6 +534,8 @@
 				<item name="Matchbox" chance="0.1" />
 				<item name="SteakKnife" chance="0.2" />
 				<item name="Rag" chance="0.15" />
+				<item name="Hook" chance="0.4" />
+				<item name="Rope" chance="0.2" />
 		</cargo>
 		<cargo chance="0.15" name="toolsIndustrial_T1">
 				<item name="Rag" chance="0.1" />
@@ -559,6 +576,7 @@
 			<item name="WinterCoif_Black" chance="0.05" />
 			<item name="WinterCoif_Blue" chance="0.05" />
 			<item name="Ushanka_Blue" chance="0.05" />
+				<item name="BoonieHat_Winter" chance="0.05" />
 		</attachments>
 		<attachments chance="0.1" name="backpacks_T1">
 			<item name="Slingbag_Black" chance="0.1" />
@@ -604,6 +622,10 @@
 			<item name="NBCHoodGray" chance="0.0625" />
 			<item name="NBCGlovesYellow" chance="0.0625" />
 			<item name="NBCGlovesGray" chance="0.0625" />
+				<item name="SkiGloves_90s" chance="0.0769" />
+				<item name="Shemag_Red" chance="0.0769" />
+				<item name="SnowstormUshanka_Brown" chance="0.0769" />
+				<item name="SantasHat" chance="0.0769" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Weapons_Small">
 			<item name="Flaregun" chance="0.01" />
@@ -646,6 +668,9 @@
 			<item name="Mag_P1_8Rnd" chance="0.076" />
 			<item name="Mag_CZ550_10rnd" chance="0.076" />
 			<item name="Mag_SSG82_5rnd" chance="0.076" />
+				<item name="Mag_VSS_10Rnd" chance="0.090" />
+				<item name="Mag_CZ527_5rnd" chance="0.090" />
+				<item name="Mag_CZ61_20Rnd" chance="0.090" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Fillers_Small">
 			<item name="XmasLights" chance="0.11" />
@@ -657,6 +682,9 @@
 			<item name="Derringer_Pink" chance="0.11" />
 			<item name="Nail" chance="0.11" />
 			<item name="GPSReceiver" chance="0.11" />
+				<item name="GlowPlug" chance="0.10" />
+				<item name="Jig" chance="0.10" />
+				<item name="ScientificBriefcaseKeys" chance="0.10" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Repairs_Small">
 			<item name="DuctTape" chance="0.05" />
@@ -692,6 +720,11 @@
 			<item name="PeachesCan" chance="0.10" />
 			<item name="SpaghettiCan" chance="0.10" />
 			<item name="TacticalBaconCan" chance="0.10" />
+				<item name="CrabCan" chance="0.031" />
+				<item name="Candycane_Green" chance="0.031" />
+				<item name="Candycane_Red" chance="0.031" />
+				<item name="Candycane_RedGreen" chance="0.031" />
+				<item name="Candycane_Yellow" chance="0.031" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Lights_Small">
 			<item name="Headtorch_Grey" chance="0.05" />
@@ -721,6 +754,9 @@
 			<item name="GasMask" chance="0.05" />
 			<item name="GP5GasMask" chance="0.05" />
 			<item name="AirborneMask" chance="0.05" />
+				<item name="Sweater_ChristmasBlue" chance="0.058" />
+				<item name="Sweater_ChristmasGreen" chance="0.058" />
+				<item name="Sweater_ChristmasRed" chance="0.058" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Weapons_Medium">
 			<item name="MKII" chance="0.083" />
@@ -744,12 +780,17 @@
 			<item name="ACOGOptic_6x" chance="0.05" />
 			<item name="StarlightOptic" chance="0.05" />
 			<item name="KazuarOptic" chance="0.05" />
+				<item name="MK4Optic_black" chance="0.10" />
+				<item name="MK4Optic_green" chance="0.10" />
+				<item name="MK4Optic_tan" chance="0.10" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Mags_Medium">
 			<item name="Mag_Ruger1022_30Rnd" chance="0.05" />
 			<item name="Mag_MP5_30Rnd" chance="0.05" />
 			<item name="Mag_UMP_25Rnd" chance="0.05" />
 			<item name="Mag_PP19_64Rnd" chance="0.05" />
+				<item name="Mag_Saiga_8Rnd" chance="0.25" />
+				<item name="Mag_Val_20Rnd" chance="0.25" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Fillers_Medium">
 			<item name="ClaymoreMine" chance="0.33" />
@@ -771,10 +812,14 @@
 			<item name="PP19" chance="0.10" />
 			<item name="UMP45" chance="0.10" />
 			<item name="FishingRod" chance="0.10" />
+				<item name="PlateCarrierVest_Black" chance="0.20" />
+				<item name="PlateCarrierVest_Green" chance="0.20" />
+				<item name="PM73Rak" chance="0.20" />
 		</cargo>
 		<cargo chance="0.25" name="Xmas_Mags_Large">
 			<item name="Mag_Saiga_Drum20Rnd" chance="0.05" />
 			<item name="Mag_STANAG_60Rnd" chance="0.05" />
 			<item name="Mag_AKM_Drum75Rnd" chance="0.05" />
+				<item name="Mag_PP19_64Rnd" chance="0.33" />
 		</cargo>
 </randompresets>
