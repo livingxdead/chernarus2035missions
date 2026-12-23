@@ -1,3 +1,4 @@
+
 {
   "Areas": [
     {
@@ -112,41 +113,128 @@
         "AroundPartName": "graphics/particles/contaminated_area_gas_around",
         "TinyPartName": "graphics/particles/contaminated_area_gas_around_tiny",
         "PPERequesterType": "PPERequester_ContaminatedAreaTint"
-			}
-		}
-    ],
+      }
+    },
+    {
+      "AreaName": "Cluster1Geyser1",
+      "Type": "GeyserArea",
+      "TriggerType": "GeyserTrigger",
+      "Data": {
+        "Pos": [4614.273, 297.071, 19645.699],
+        "Radius": 2,
+        "PosHeight": 20,
+        "NegHeight": 5,
+        "EffectInterval": 7200,
+        "EffectDuration": 180
+      }
+    },
+    {
+      "AreaName": "Cluster1Geyser2",
+      "Type": "GeyserArea",
+      "TriggerType": "GeyserTrigger",
+      "Data": {
+        "Pos": [1565.327, 355.273, 18962.447],
+        "Radius": 2,
+        "PosHeight": 20,
+        "NegHeight": 5,
+        "EffectInterval": 6000,
+        "EffectDuration": 90
+      }
+    },
+    {
 
-	"SafePositions":[
-		[1185, 10470],
-		[6500, 12180],
-		[4446.667, 10993.33],
-		[4813.333, 9920],
-		[5986.667, 9506.666],
-		[5513.333, 11080],
-		[7600, 9580],
-		[9650, 11020],
-		[9945, 12455],
-		[12825, 12930],
-		[12600, 12445],
-		[12825, 12930],
-		[12600, 12445],
-		[12465, 11800],
-		[11670, 10510],
-		[12975, 11105],
-		[12760, 10313.33],
-		[10946.67, 10060],
-		[11013.33, 8066.667],
-		[12450, 9140],
-		[11810, 9690],
-		[9160, 7050],
-		[9700, 8690],
-		[9140, 8600],
-		[6240, 9390],
-		[5880, 7160],
-		[4680, 7200],
-		[3086.667, 7100],
-		[2173.333, 7206.667],
-		[1513.333, 7226.667],
-		[793.3333, 6880]
-	]
+      "AreaName": "Cluster1Hot",
+      "Type": "HotSpringArea",
+      "TriggerType": "HotSpringTrigger",
+      "Data": {
+        "Pos": [4614.273, 297.071, 19645.699],
+        "Radius": 12,
+        "PosHeight": 5,
+        "NegHeight": 5
+      }
+    },
+    {
+      "AreaName": "Cluster2Hot",
+      "Type": "HotSpringArea",
+      "TriggerType": "HotSpringTrigger",
+      "Data": {
+        "Pos": [1565.327, 355.273, 18962.447],
+        "Radius": 12,
+        "PosHeight": 5,
+        "NegHeight": 5
+      }
+    },
+    {
+
+      "AreaName": "Cluster1Smoke",
+      "Type": "SpookyArea",
+      "TriggerType": "SpookyTrigger04",
+      "Data": {
+        "Pos": [4614.273, 297.071, 19645.699],
+        "Radius": 10,
+        "PosHeight": 25,
+        "NegHeight": 5,
+        "InnerRingCount": 3,
+        "InnerPartDist": 12,
+        "OuterRingToggle": 1,
+        "OuterPartDist": 20,
+        "OuterOffset": 0,
+        "VerticalLayers": 3,
+        "VerticalOffset": 0,
+        "ParticleName": "graphics/particles/volcano_smoke"
+      }
+    },
+    {
+      "AreaName": "Cluster2Smoke",
+      "Type": "SpookyArea",
+      "TriggerType": "SpookyTrigger04",
+      "Data": {
+        "Pos": [1565.327, 355.273, 18962.447],
+        "Radius": 10,
+        "PosHeight": 25,
+        "NegHeight": 5,
+        "InnerRingCount": 3,
+        "InnerPartDist": 12,
+        "OuterRingToggle": 1,
+        "OuterPartDist": 20,
+        "OuterOffset": 0,
+        "VerticalLayers": 3,
+        "VerticalOffset": 0,
+        "ParticleName": "graphics/particles/volcano_smoke"
+      }
+    }
+  ],
+  "SafePositions": [
+    [1185, 10470],
+    [6500, 12180],
+    [4446.667, 10993.33],
+    [4813.333, 9920],
+    [5986.667, 9506.666],
+    [5513.333, 11080],
+    [7600, 9580],
+    [9650, 11020],
+    [9945, 12455],
+    [12825, 12930],
+    [12600, 12445],
+    [12825, 12930],
+    [12600, 12445],
+    [12465, 11800],
+    [11670, 10510],
+    [12975, 11105],
+    [12760, 10313.33],
+    [10946.67, 10060],
+    [11013.33, 8066.667],
+    [12450, 9140],
+    [11810, 9690],
+    [9160, 7050],
+    [9700, 8690],
+    [9140, 8600],
+    [6240, 9390],
+    [5880, 7160],
+    [4680, 7200],
+    [3086.667, 7100],
+    [2173.333, 7206.667],
+    [1513.333, 7226.667],
+    [793.3333, 6880]
+  ]
 }
